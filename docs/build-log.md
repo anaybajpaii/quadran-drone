@@ -13,5 +13,5 @@
 - Soldering ESC's to the plate via the XT60 pigtails
 
 **Photos:**
-![The parts](photos\2026-12-23-dryfitmotorsparts.jpeg)
-![The build](photos\2026-12-23-dryfitmotors.jpeg)
+![The parts](photos/2026-12-23-dryfitmotorsparts.jpeg)
+![The build](photos/2026-12-23-dryfitmotors.jpeg)
