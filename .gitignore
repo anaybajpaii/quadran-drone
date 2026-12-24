@@ -1,0 +1,15 @@
+# Arduino build artifacts
+*.elf
+*.hex
+*.eep
+*.o
+*.d
+
+# Experimental data
+*.BIN
+*.bin
+*.log
+
+# Temporary files
+.DS_Store
+Thumbs.db

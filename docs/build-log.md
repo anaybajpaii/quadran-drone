@@ -15,3 +15,26 @@
 **Photos:**
 ![The parts](photos/2026-12-23-dryfitmotorsparts.jpeg)
 ![The build](photos/2026-12-23-dryfitmotors.jpeg)
+
+## 2026-12-24
+
+**Goal:** Set up the Teensy 4.1 development environment and establish a reliable 1 kHz timing and SD-card logging system.
+
+**What I did:**
+- Installed Arduino IDE and Teensy board support on Windows.
+- Successfully uploaded and tested the Blink sketch on the Teensy 4.1.
+- Implemented a fixed 1 kHz loop and measured its timing.
+- Tested the onboard 32 GB microSD card for reading and writing.
+- Implemented a buffered SD logger using `IntervalTimer` and a RAM ring buffer.
+- Tested continuous SD logging with 74,999 records written and zero dropped records.
+- Measured timer intervals under SD logging load, recording 1000 μs minimum and maximum intervals and 0 μs reported absolute jitter.
+
+**What went wrong:**
+- Nothing
+
+**Next:**
+- solder and create the power frame
+
+**Photos:**
+![Test results](test-results.md)
+![The build](photos/2026-12-24-blinktest.jpeg)
