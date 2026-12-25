@@ -38,3 +38,23 @@
 **Photos:**
 ![Test results](test-results.md)
 ![The build](photos/2026-12-24-blinktest.jpeg)
+
+## 2026-12-25
+
+**Goal:** Implement a hardware-independent iBUS receiver parser and establish host-side testing.
+
+**What I did:**
+- Created a modular firmware directory structure separating libraries, tests and hardware-specific examples.
+- Implemented a byte-by-byte iBUS parser in C++17.
+- Added 32-byte packet recognition and checksum validation.
+- Implemented extraction of all 14 receiver channels.
+- Added packet resynchronisation to handle junk bytes and partial packets.
+- Created five host-side unit tests using `assert`.
+- Compiled and successfully ran all five tests using g++ on Windows.
+
+**What went wrong:**
+- A couple of bugs in compiling and running the .exe file
+- Initially had to account for packet misalignment and partial packets, ensuring the parser could resynchronise and accept subsequent valid packets.
+
+**Next:**
+- Integrate the iBUS receiver with the Teensy 4.1 serial interface and implement receiver timeout detection.
