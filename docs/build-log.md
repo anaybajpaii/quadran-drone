@@ -58,3 +58,22 @@
 
 **Next:**
 - Integrate the iBUS receiver with the Teensy 4.1 serial interface and implement receiver timeout detection.
+
+## 2026-12-28
+
+**Goal:** Assemble the F450 quadcopter's physical frame and begin installing the propulsion system; practice soldering
+
+**What I did:**
+- Assembled the F450 frame by attaching all four arms to the centre plates.
+- Mounted all four brushless motors onto their respective arms.
+- Mounted all four SimonK 30A ESCs onto the arms.
+- Practiced soldering using some spare wires and a perfboard.
+
+**What went wrong:**
+- Initially mounted the ESCs before completing the PDB wiring, which would have made soldering and accessing the power connections more difficult.
+- Had to reconsider the assembly order to keep the PDB accessible during electrical integration.
+
+**Next:**
+- Reposition the ESCs to allow access to the PDB.
+- Complete the power distribution assembly with the battery lead, ESC power connections and capacitors.
+- Install the PDB and continue with the remaining frame and electronics assembly.
