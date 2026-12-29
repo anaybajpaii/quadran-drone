@@ -77,3 +77,28 @@
 - Reposition the ESCs to allow access to the PDB.
 - Complete the power distribution assembly with the battery lead, ESC power connections and capacitors.
 - Install the PDB and continue with the remaining frame and electronics assembly.
+![The build](photos/2026-12-28-escmount.jpeg)
+
+
+## 2026-12-29
+
+**Goal:** Set up the Raspberry Pi Zero W camera system, troubleshoot connectivity and camera hardware, and practice soldering.
+
+**What I did:**
+- Connected and set up the Raspberry Pi Camera Module with the Raspberry Pi Zero W.
+- Flashed the Raspberry Pi OS onto the Pi using Raspberry Pi Imager.
+- Configured and troubleshooted SSH connectivity to establish remote access to the Pi.
+- Identified and resolved a camera ribbon cable compatibility issue by obtaining the correct ribbon cable size.
+- Conducted a stopwatch-based test to measure camera feed latency and lag.
+- Practiced soldering on a perfboard to improve soldering technique.
+- Replaced the soldering iron tip after the original tip oxidised.
+
+**What went wrong:**
+- Initially encountered SSH connectivity issues while attempting to access the Raspberry Pi remotely.
+- The camera ribbon cable was incompatible with the Pi's connector, requiring a correctly sized replacement.
+- The soldering iron tip oxidised during practice, requiring it to be replaced.
+
+**Next:**
+- Practice soldering on the perfboard, focusing on clean, properly wetted joints.
+
+![Camera](photos/2026-12-28-picamera.jpeg)
